@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gourmet Haven - Discover premium, high-quality, and delicious recipes for every occasion. Learn how to cook like a professional chef at home.">
+  <title>Gourmet Haven | Premium Recipes for Home Cooks</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        Gourmet<span>Haven</span>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About & Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" style="background-image: url('assets/images/hero-bg.png');">
+      <div class="hero-content">
+        <span class="hero-badge">Savor the Art of Cooking</span>
+        <h1>Simple Recipes, Premium Flavors</h1>
+        <p>Elevate your everyday dining experience with our chef-curated recipes designed for passionate home cooks.</p>
+        <a href="#recipes" class="btn btn-primary">Explore Recipes</a>
+        <a href="about.html" class="btn btn-secondary">Our Story</a>
+      </div>
+    </section>
+
+    <!-- Recipes Section -->
+    <section id="recipes" style="padding: 2rem 0;">
+      <div class="section-title-wrap">
+        <span class="section-subtitle">Chef's Selection</span>
+        <h2 class="section-title">Featured Recipes</h2>
+        <p class="section-desc">Handcrafted meals focusing on fresh, seasonal ingredients and sophisticated cooking techniques made simple.</p>
+      </div>
+
+      <!-- Categories Filter Tabs (Visual representation of categories) -->
+      <div class="categories-container">
+        <button class="category-tab active">All Recipes</button>
+        <button class="category-tab">Breakfast</button>
+        <button class="category-tab">Dinner</button>
+        <button class="category-tab">Desserts</button>
+      </div>
+
+      <!-- Recipes Grid -->
+      <div class="recipes-grid">
+        
+        <!-- Recipe 1: Tuscan Chicken -->
+        <article class="recipe-card">
+          <div class="recipe-img-container">
+            <span class="recipe-badge">Dinner</span>
+            <img src="assets/images/tuscan-chicken.png" alt="Creamy Tuscan Garlic Chicken in skillet">
+          </div>
+          <div class="recipe-info">
+            <div class="recipe-meta">
+              <span>⏱ 30 Mins</span>
+              <span>👥 4 Servings</span>
+            </div>
+            <h3>Creamy Tuscan Garlic Chicken</h3>
+            <p>Tender pan-seared chicken breasts simmered in a luscious cream sauce loaded with garlic, sun-dried tomatoes, and fresh baby spinach.</p>
+            <div class="recipe-footer">
+              <span class="recipe-difficulty difficulty-easy">Easy</span>
+              <a href="tuscan-chicken.html" class="recipe-link">View Recipe →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Recipe 2: Avocado Toast -->
+        <article class="recipe-card">
+          <div class="recipe-img-container">
+            <span class="recipe-badge">Breakfast</span>
+            <img src="assets/images/avocado-toast.png" alt="Gourmet Avocado Toast with poached egg">
+          </div>
+          <div class="recipe-info">
+            <div class="recipe-meta">
+              <span>⏱ 15 Mins</span>
+              <span>👥 2 Servings</span>
+            </div>
+            <h3>Gourmet Avocado Toast</h3>
+            <p>Crispy toasted artisan sourdough topped with rich mashed avocado, fresh cherry tomatoes, microgreens, and a perfectly runny poached egg.</p>
+            <div class="recipe-footer">
+              <span class="recipe-difficulty difficulty-easy">Easy</span>
+              <a href="avocado-toast.html" class="recipe-link">View Recipe →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Recipe 3: Chocolate Lava Cake -->
+        <article class="recipe-card">
+          <div class="recipe-img-container">
+            <span class="recipe-badge">Desserts</span>
+            <img src="assets/images/lava-cake.png" alt="Decadent Chocolate Lava Cake with ice cream">
+          </div>
+          <div class="recipe-info">
+            <div class="recipe-meta">
+              <span>⏱ 25 Mins</span>
+              <span>👥 2 Servings</span>
+            </div>
+            <h3>Decadent Chocolate Lava Cake</h3>
+            <p>A classic dessert featuring a warm, cakey exterior with a rich, molten chocolate center that flows elegantly when cut. Served with vanilla ice cream.</p>
+            <div class="recipe-footer">
+              <span class="recipe-difficulty difficulty-medium">Medium</span>
+              <a href="lava-cake.html" class="recipe-link">View Recipe →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+      <div class="newsletter-card">
+        <h2>Join the Gourmet Club</h2>
+        <p>Subscribe to receive weekly chef tips, seasonal recipes, and exclusive culinary guides directly to your inbox.</p>
+        <form class="newsletter-form" action="#" onsubmit="event.preventDefault(); alert('Thank you for subscribing to Gourmet Haven!');">
+          <input type="email" placeholder="Enter your email address" required aria-label="Email address for newsletter">
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-about">
+        <h3>Gourmet Haven</h3>
+        <p>Bringing restaurant-quality dining to your kitchen counter with easy-to-follow guidelines, premium designs, and beautiful culinary inspiration.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Chef</a></li>
+          <li><a href="about.html#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h3>Follow Us</h3>
+        <p>Share your creations with the community using hashtag #GourmetHaven.</p>
+        <div class="footer-social-icons">
+          <a href="#" class="social-icon" aria-label="Facebook">FB</a>
+          <a href="#" class="social-icon" aria-label="Instagram">IG</a>
+          <a href="#" class="social-icon" aria-label="Pinterest">PIN</a>
+          <a href="#" class="social-icon" aria-label="Twitter">TW</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Gourmet Haven. All rights reserved.</p>
+      <p>Crafted for Food Enthusiasts</p>
+    </div>
+  </footer>
+
+</body>
+</html>
